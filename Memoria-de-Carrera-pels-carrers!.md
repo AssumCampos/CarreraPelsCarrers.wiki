@@ -1,4 +1,3 @@
-# Carrera pels carrers!
 
 ![image](https://user-images.githubusercontent.com/115658790/198892978-b0061b94-3b78-493b-bcef-dc1b1e6ceadc.png)
 
